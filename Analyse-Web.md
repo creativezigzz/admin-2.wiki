@@ -21,6 +21,7 @@
 #### Site dynamique interne - intranet -**internal.woodytoys.be**.
 1. Conception et développement d'un site Web dynamique en PHP/MySQL pour l'intranet de Woodytoys.
 2. D'un serveur SOA interne qui permettra de résoudre toutes les requêtes DNS local et uniquement local pour des raisons de sécurité.
-3. D'un système de fichier qui permettra au employer de stocker et partager des fichier de manière sécuriser au sein de l'entreprise.
-4. Un serveur web qui permettra d'avoir accès a une interface graphique lier au système de fichier.
-5. L'accès se fera via l'addresse **internal.woodytoys.be**  cfr Analyse DNS #Todo
+3. Mise en place d'un système de gestion de compte pour permettre aux employés de Woodytoys de se connecter et de gérer leur compte.
+4. D'un système de fichier qui permettra au employer de stocker et partager des fichier de manière sécuriser au sein de l'entreprise.
+5. Un serveur web qui permettra d'avoir accès a une interface graphique lier au système de fichier.
+6. L'accès se fera via l'addresse **internal.woodytoys.be**  cfr Analyse DNS #Todo
