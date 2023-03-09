@@ -35,4 +35,6 @@ Apache et Nginx sont deux des serveurs web les plus couramment utilisés pour h�
 2.  Nginx : Nginx est également un serveur web open source et gratuit, développé par Nginx Inc. Il est principalement utilisé pour servir des pages web statiques et dynamiques, ainsi que pour agir en tant que proxy inverse pour les applications web. Nginx est apprécié pour sa vitesse et sa performance, et est souvent utilisé pour les sites à forte charge tels que Netflix, Airbnb, Dropbox, etc.
     
 3.  Caddy : Caddy est une alternative relativement nouvelle et open source à Apache et Nginx. Caddy est développé en Go et est conçu pour être simple à configurer et à utiliser, tout en offrant une sécurité de pointe grâce à l'intégration de la technologie de chiffrement HTTPS Let's Encrypt. Caddy peut être utilisé pour héberger des sites web statiques et dynamiques, ainsi que pour agir en tant que proxy inverse pour les applications web.
+
+Sources : ChatGPT #TODO
 -   Pour le web : Positionnement et communication serveurs web / DB, utilisation éventuelle de proxy, ...
