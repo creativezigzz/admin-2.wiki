@@ -151,4 +151,4 @@ Voila les différentes étapes qui seront nécessaire à la mise en route du ser
 
 [7] _What is NGINX ? -NGINX_. (s. d.). Consulté le 10 mars 2023, à l’adresse https://www.nginx.com/resources/glossary/nginx/
 	
-[8] ChatGPT - Lien vers la page CHATGPT
+[8] ChatGPT - [chatGpt_analyse_mail](https://github.com/creativezigzz/admin-2/wiki/ChatGPT---Analyse-web)
