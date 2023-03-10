@@ -41,10 +41,12 @@ Les services proposés par Azure sont variés.
 En fonction des besoins de l'entreprise, les tarifs proposés par azure peuvent varier et rapidement augmenter si les besoins sont diverses et importants. Le tarif proposé par Microsoft pour un pack "Intégration continue et déploiement continu pour les conteneurs" s'élève à près de 700$ par mois.
 Microsoft s'est engagé à fournir des serveurs tournant 100% aux énergies renouvelables ainsi que leurs bureaux d'ici 2025 en Europe, Moyen orient et Afrique.
 
-* ### AWS : Le service cloud d'Amazon est le plus utilisé actuellement, il fournit des services similaires à Azure. Pour ce qui est de la sécurité, AWS et Azure sont au même niveau, AWS à juste une documentation de meilleure qualité qu'Azure et fournit un système de cryptage plus évolué avec Galois Counter Mode (GCM).
+* ### AWS :  
+Le service cloud d'Amazon est le plus utilisé actuellement, il fournit des services similaires à Azure. Pour ce qui est de la sécurité, AWS et Azure sont au même niveau, AWS à juste une documentation de meilleure qualité qu'Azure et fournit un système de cryptage plus évolué avec Galois Counter Mode (GCM).
 AWS s'est engagé à réduire ses émissions de gaz à effet de serre afin d'avoir des serveurs durables. Amazon est le leader mondial de la mise en vert de ses serveurs avec comme objectif 100% des serveurs tournants aux énergies renouvelables en 2025.
 
-* ### Heroku : Heroku est plus utilisé pour des petites infrastructures mais prend aussi en charge les containers. De plus Heroku n'est disponible qu'en Europe et aux États-Unis, si certains clients de l'entreprise sont en Asie, ils vont possiblement avoir des délais. 
+* ### Heroku :  
+Heroku est plus utilisé pour des petites infrastructures mais prend aussi en charge les containers. De plus Heroku n'est disponible qu'en Europe et aux États-Unis, si certains clients de l'entreprise sont en Asie, ils vont possiblement avoir des délais. 
 La tarification d'Heroku commence à 250$ pour les services nécessaires à l'entreprise.
 Aucune documentation n'a été trouvée sur une possible mise au vert de Heroku ou durabilité de ses serveurs. 
 
