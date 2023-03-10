@@ -1,1 +1,1 @@
-OK
+[Chat_GPT_Lucas][https://github.com/creativezigzz/admin-2/wiki/ChatGPT---Analyse-web ]
