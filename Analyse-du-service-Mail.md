@@ -101,4 +101,5 @@ De ce fait nous opterons pour le logiciel payant Microsoft 365 pour son grand no
 - Quels sont les avantages et les désavantages d'un service mail en DMZ ?
 - Quels sont les avantages et les désavantages d'un service mail en Cloud et en Local ?
 - Fait moi un tableau comparatif entre ces logiciels de mailing : Microsft OutLook Mailerlite et Slack
+- LImite de mail que slack peut envoyer
 
