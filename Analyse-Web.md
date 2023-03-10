@@ -27,14 +27,26 @@
 6. L'accès se fera via l'addresse **internal.woodytoys.be**  cfr Analyse DNS #Todo
 
 ### 3.  Identification des choix architecturaux à poser :
-#### Liste et description des différents choix 
-Apache et Nginx sont deux des serveurs web les plus couramment utilisés pour héberger des sites web. Voici une brève explication de chacun d'eux ainsi que une option plus récente, candy:
 
-1.  Apache : Apache est un serveur web open source et gratuit, développé par la Fondation Apache. Il est disponible sur de nombreuses plates-formes, y compris Linux, Windows, macOS, etc. Apache est utilisé par un grand nombre de sites web à travers le monde, y compris certains des sites les plus populaires tels que Airbnb, LinkedIn et Mozilla. Il prend en charge un large éventail de fonctionnalités, notamment la prise en charge de modules tiers, le filtrage de contenu, la réécriture d'URL, la compression de données, etc.
-    
-2.  Nginx : Nginx est également un serveur web open source et gratuit, développé par Nginx Inc. Il est principalement utilisé pour servir des pages web statiques et dynamiques, ainsi que pour agir en tant que proxy inverse pour les applications web. Nginx est apprécié pour sa vitesse et sa performance, et est souvent utilisé pour les sites à forte charge tels que Netflix, Airbnb, Dropbox, etc.
-    
-3.  Caddy : Caddy est une alternative relativement nouvelle et open source à Apache et Nginx. Caddy est développé en Go et est conçu pour être simple à configurer et à utiliser, tout en offrant une sécurité de pointe grâce à l'intégration de la technologie de chiffrement HTTPS Let's Encrypt. Caddy peut être utilisé pour héberger des sites web statiques et dynamiques, ainsi que pour agir en tant que proxy inverse pour les applications web.
 
-Sources : ChatGPT #TODO
--   Pour le web : Positionnement et communication serveurs web / DB, utilisation éventuelle de proxy, ...
+### 3.  Identification des choix architecturaux à poser :
+#### A quoi penser ? :
+-   **Positionnement des serveurs web et de la base de données :** Les serveurs web et la base de données peuvent être installés sur le même serveur ou sur des serveurs différents. Le choix dépendra des besoins spécifiques du projet, notamment de la charge de trafic prévue et des exigences en matière de sécurité.
+    
+-   **Communication entre les serveurs web et la base de données :** La communication entre les serveurs web et la base de données peut se faire soit en utilisant une connexion locale (sur le même serveur), soit en utilisant une connexion à distance (sur des serveurs différents). Les connexions à distance nécessitent une configuration de réseau spécifique pour assurer la sécurité et la performance.
+    
+-   **Utilisation de proxy :** Un proxy est un serveur intermédiaire qui peut être utilisé pour améliorer la sécurité, la performance et la disponibilité d'un site web. Par exemple, un proxy peut être utilisé pour répartir la charge de trafic entre plusieurs serveurs web, pour filtrer le trafic malveillant ou pour fournir un accès sécurisé aux ressources internes du réseau.
+    
+-   **Utilisation de la mise en cache :** La mise en cache est une technique courante utilisée pour améliorer la performance des sites web. Les serveurs web peuvent mettre en cache des pages web fréquemment consultées pour réduire le temps de réponse du serveur.
+#### Justification du choix posé
+##### Positionnement des serveurs web et de BDD:
+Le positionnement des serveurs web et de la base de données est un choix important dans l'architecture d'un service web. Il existe deux options principales :
+
+1.  Installation sur le même serveur : Cette option est courante pour les petits projets avec une faible charge de trafic. Dans ce cas, les serveurs web et la base de données sont installés sur la même machine physique ou virtuelle. Cette configuration est souvent moins coûteuse, car elle ne nécessite qu'un seul serveur. Cependant, elle peut limiter les performances en cas de pics de trafic ou de demandes intensives de la base de données, car les ressources de la machine sont partagées entre les serveurs web et la base de données.
+    
+2.  Installation sur des serveurs différents : Cette option est courante pour les projets avec une charge de trafic élevée ou des exigences de sécurité strictes. Dans ce cas, les serveurs web et la base de données sont installés sur des machines distinctes et communiquent via un réseau local ou une connexion à distance. Cette configuration permet de mieux répartir la charge de trafic entre les différents serveurs et de garantir une meilleure sécurité en isolant la base de données du réseau public. Cependant, cette configuration peut être plus coûteuse, car elle nécessite plusieurs serveurs et une configuration de réseau spécifique pour assurer la communication entre les différents serveurs.
+
+3. Differentiation de web interne et web externe : Dans cette dernière option, étant donné que le client souhaite avoir un site web accessible en interne et un autre pour le grand public, on peut donc le séparés en deux -> Le serveur web externe et le serveur web interne ainsi que la DB. Pour cela nous pouvons donc mettre le site statique en externe dans la DMZ étant donné qu'il ne contient aucune donnée importante et ne fais pas d'appel à la base de donnée (statique). La base de donnée et le serveur web interne quant à eux peuvent être placés derriere un firewall dans la trusted zone et n'ouvrir les ports que aux clients B2B ou aux employés de l'entreprise.
+
+### 4.  Choix des solutions logicielles
+
