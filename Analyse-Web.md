@@ -25,8 +25,8 @@ Auteur: Lucas Silva | Groupe M1-3
 2. Mise en place d'un système de gestion de compte pour permettre aux employés de Woodytoys de se connecter et de gérer leur compte.
 3. D'un serveur SOA interne qui permettra de résoudre toutes les requêtes DNS local et uniquement local pour des raisons de sécurité.
 4. D'un système de fichier qui permettra au employer de stocker et partager des fichier de manière sécuriser au sein de l'entreprise.
-5. Un serveur web qui permettra d'avoir accès a une interface graphique lier au système de fichier.
-6. L'accès se fera via l'addresse **internal.woodytoys.be**  cfr Analyse DNS #Todo
+5. Un serveur web qui permettra d'avoir accès a une interface graphique lier au système de fichier. [3]
+6. L'accès se fera via l'addresse **internal.woodytoys.be**  cfr Analyse DNS
 ### 3.  Identification des choix architecturaux à poser :
 #### A quoi penser ? :
 -   **Positionnement des serveurs web et de la base de données :** Les serveurs web et la base de données peuvent être installés sur le même serveur ou sur des serveurs différents. Le choix dépendra des besoins spécifiques du projet, notamment de la charge de trafic prévue et des exigences en matière de sécurité.
@@ -48,7 +48,7 @@ Le positionnement des serveurs web et de la base de données est un choix import
 **Solution ->** Nous choississons donc la dernière possibilité. En effet cela permettrea de réduire la charge et renforcer la sécurité quant à l'accès à la base de donnée. 
 Etant donné que l'utilisation de container nous permet d'éliminer le problème de matériel sur différentes machines cela nous semble la plus optimal dans ce cas précis.
 ##### Communication entre les serveurs web et la base de données + proxy inversé :
-Le choix de l'utilisation d'un proxy inversé est un autre élément important dans l'architecture d'un service web.
+Le choix de l'utilisation d'un proxy inversé est un autre élément important dans l'architecture d'un service web.[2]
 
 Un proxy inversé est un serveur web qui agit en tant qu'intermédiaire entre les utilisateurs et les serveurs web de l'application. Il peut être utilisé pour plusieurs raisons :
 
@@ -79,7 +79,8 @@ Il existe plusieurs manières de mettre en place la mise en cache dans un servic
 
 Après analyse nous nous pencherons plus pour un chache côté proxy. Mais étant donné que plus haut, le proxy est attaché au serveur web nous pouvons également dire que c'est un cache côté serveur.
 
-### 4.  Choix des solutions logicielles
+### 4.  Choix des solutions logicielles [1][2][5][7][8]
+
 ####  Détermination des critères de choix en regard de la demande du client
 Pour répondre aux différents besoin sd'architectures nous pouvons établir plusieurs critères:
 1. **Complexité de configuration**
@@ -126,7 +127,7 @@ En résumé, si l'entreprise est petite et a besoin d'une solution facile à gé
 
 ### 5.  Synthèse de la solution finale et de son architecture : 
 #### Description de l'ensemble et identification des éléments importants de la configuration.
-Voila les différentes étapes qui seront nécessaire à la mise en route du serveur web et proxy sous Caddy :
+Voila les différentes étapes qui seront nécessaire à la mise en route du serveur web et proxy sous Caddy [6]:
 1. Pull l'image caddy sur la machine host
 2. Installation
 3. Configuration de Caddy en utilisant un Caddyfile
