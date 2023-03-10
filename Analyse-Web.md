@@ -1,3 +1,5 @@
+Auteur: Lucas Silva | Groupe M1-3
+
 ### 1.  Identification dans le cahier des charges des fonctionnalités et demandes liée au service
 - Mise en place de 3 sites pour Woodytoys dont :
 	- 2 accessible par l'extérieur :
