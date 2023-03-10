@@ -10,13 +10,13 @@
 
 # 2)Identification des besoins techniques découlant de l'étape précédente.
 
--Installer un logiciel client mail sur les postes de l'entreprise
--Configuration du client mail :
+1. Installer un logiciel client mail sur les postes de l'entreprise
+2. Configuration du client mail :
  - les adresses redirigées
  - le format des mails pour les employés
-- Configuration d'un accès à distance à l'adresse mail
-- Gestion du stockage : Local ou Cloud
--Sécurisation des données confidentielles (les mails)
+3. Configuration d'un accès à distance à l'adresse mail
+4. Gestion du stockage : Local ou Cloud
+5. Sécurisation des données confidentielles (les mails)
 
 
 # 3)Identification des choix architecturaux à poser : 
