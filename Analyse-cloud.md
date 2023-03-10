@@ -1,20 +1,17 @@
 ## 1. Identification des besoins fonctionnels pour l'hébergement des containers
 
 Le client souhaiterai délocaliser ses services dans le cloud. Il utilise des services internes, un service web, un service mail et dns.
-Il faut faire attention à :  
-- l'adressage  
-- la sécurisation des accès via vpn  
-- la fiabilité du service  
+
 Le client souhaite que ses services soient conteneurisés afin de pouvoir migrer facilement ses données en cas de changement de fournisseur.  
-De plus, l'entreprise s'engage pour la transition écologique, il faut donc que l'hébergeur respecte les conditions du client.  
+De plus, l'entreprise s'engage pour la transition écologique, il faut donc que l'hébergeur respecte les conditions du client avec possiblement une source d'énergie verte, une sobriété numérique, ...
 Finalement, l'hébergement de services sur un serveur cloud à un coût, il faut le prendre en compte.
 
 
 ## 2. Identification des besoins techniques découlant de l'étape précédente
 
-La délocalisation des services dans le cloud implique que les serveurs hébergeants les conteneurs soient compatibles avec les demandes du client.
+La délocalisation des services dans le cloud implique que les serveurs hébergeant les conteneurs soient compatibles avec les demandes du client.
 
-Les services cloud seront utilisés par plusieurs types d'utilisateurs avec chacun des besoins et des autorisations différentes. 
+Les services cloud seront utilisés par plusieurs types d'utilisateurs avec chacun des besoins et des autorisations différentes.
 
 
 * ### Adressage :  
@@ -32,4 +29,28 @@ Les besoins de l'entreprise sont actuellement bien définis mais il est possible
 * ### La flexibilité :  
 Les serveurs cloud doivent être capables de répondre aux possibles changements dans l'architecture des services.
 
-3. Identification des choix architecturaux à poser :
+3. ## Identification des choix architecturaux à poser :
+
+Il existe différents services cloud fournissant des services différents :
+
+
+* ### Azure :  
+Azure est un service proposé par Microsoft, il permet l'utilisation d'ACI (Azure Container Instances), ce qui permet l'utilisation rapie du CLI docker ou de VSCode. Ils permettent de passer rapidement du local au cloud.
+Grace à Docker, la conteneurisation est directement appliquée et le cloud computing peut être rapidement mit en place.
+Les services proposés par Azure sont variés.
+En fonction des besoins de l'entreprise, les tarifs proposés par azure peuvent varier et rapidement augmenter si les besoins sont diverses et importants. Le tarif proposé par Microsoft pour un pack "Intégration continue et déploiement continu pour les conteneurs" s'élève à près de 700$ par mois.
+Microsoft s'est engagé à fournir des serveurs tournant 100% aux énergies renouvelables ainsi que leurs bureaux d'ici 2025 en Europe, Moyen orient et Afrique.
+
+* ### AWS : Le service cloud d'Amazon est le plus utilisé actuellement, il fournit des services similaires à Azure. Pour ce qui est de la sécurité, AWS et Azure sont au même niveau, AWS à juste une documentation de meilleure qualité qu'Azure et fournit un système de cryptage plus évolué avec Galois Counter Mode (GCM).
+AWS s'est engagé à réduire ses émissions de gaz à effet de serre afin d'avoir des serveurs durables. Amazon est le leader mondial de la mise en vert de ses serveurs avec comme objectif 100% des serveurs tournants aux énergies renouvelables en 2025.
+
+* ### Heroku : Heroku est plus utilisé pour des petites infrastructures mais prend aussi en charge les containers. De plus Heroku n'est disponible qu'en Europe et aux États-Unis, si certains clients de l'entreprise sont en Asie, ils vont possiblement avoir des délais. 
+La tarification d'Heroku commence à 250$ pour les services nécessaires à l'entreprise.
+Aucune documentation n'a été trouvée sur une possible mise au vert de Heroku ou durabilité de ses serveurs. 
+
+
+## Sources : 
+
+* [Green it chez Azure](https://azure.microsoft.com/en-us/blog/sharing-the-latest-improvements-to-efficiency-in-microsoft-s-datacenters/#:~:text=We%20are%20committed%20to%20shifting,centers%2C%20buildings%2C%20and%20campuses.)
+* [Comparatif sécurité Azure et AWS](https://nira.com/aws-security-vs-azure-security/#:~:text=AWS%20and%20Azure%20are%20almost,services%20and%20options%20than%20Azure)
+* [Green it chez AWS](https://www.lightreading.com/climate-change/aws-microsoft-lead-charge-in-data-center-sustainability/d/d-id/783387) 
