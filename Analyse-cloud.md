@@ -31,6 +31,18 @@ Les serveurs cloud doivent être capables de répondre aux possibles changements
 
 3. ## Identification des choix architecturaux à poser :
 
+Il existe 2 alternatives logiques pour l'hébergement des services sur le cloud. Soit tout est stocké sur le même serveur, mais alors la sécurité d'accès aux données est plus compliqué à mettre en place. Soit les services sont stockés sur des serveurs différents :  
+Les services internes (web, SOA et résolveur DNS) sont stockés sur un vpn dans le cloud. Cela permet un stockage dans un environnement sécurisé.
+Les services web et mail ainsi que le SOA externe peuvent être stockés dans un serveur dans une DMZ car ces données doivent être accessibles par tous.
+
+Il a été choisit de créer une architecture réseau séparée avec une trusted zone et une DMZ afin de limiter les risques de sécurité.
+
+![image](https://user-images.githubusercontent.com/75579209/224376541-672c12fa-e127-4f8f-a819-dac0ae916054.png)
+
+
+
+4. ## Choix des solutions d'hébergement : 
+
 Il existe différents services cloud fournissant des services différents :
 
 
@@ -50,6 +62,24 @@ Heroku est plus utilisé pour des petites infrastructures mais prend aussi en ch
 La tarification d'Heroku commence à 250$ pour les services nécessaires à l'entreprise.
 Aucune documentation n'a été trouvée sur une possible mise au vert de Heroku ou durabilité de ses serveurs. 
 
+
+## Choix pour le client : 
+AWS est le service proposé au client. 
+Concernant les différentes questions techniques (accessibilité, de sécurité, stockage, ...) AWS à une documentation qui est assez complète. De plus, ce service est le leader du marché actuellement et les entreprises l'utilisant sont nombreuses.
+AWS est disponible mondialement, donc le service est déjà disponible si l'entreprise à des objectifs ou clients a l'internationale.
+AWS à aussi une politique de green it qui à été mise en place et ils souhaitent atteindre leur objectif d'ici 2 ans.
+De plus, le choix d'AWS à été fait pour le prototype car ils offrent un service gratuit pendant 6 mois / 1 an.
+
+## Choix pour le prototype : 
+AWS à aussi été choisit pour le prototype. Le service que nous souhaitons utiliser est gratuit pendant 6 mois / 1 an. De plus, comme dit plus haut, AWS à une documentation assez complète et accessible.
+
+
+5. ## Synthèse de la solution finale et de son architecture :  
+
+La solution finale proposée au client est de passer par AWS pour fournir les serveurs cloud pour l'hébergement. 
+Les services seront séparés en container et hébergé sur le cloud.
+Ceux-ci seront séparés en 2 avec une trusted zone accessible qu'aux employés de l'entreprise qui ont été autorisés. Elle contiendra les services internes : web, SOA et résolveur DNS.
+L'autre partie sera la DMZ qui sera accessible à tous, elle contiendra le SOA externe, le serveur Mail et web externe.
 
 ## Sources : 
 
