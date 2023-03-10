@@ -78,9 +78,13 @@ Stockage : 20Go
 
 ##Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés
 ![image](https://user-images.githubusercontent.com/45571110/224372043-7bf1bd10-83d6-4f41-b1e9-4d1eb4790f64.png)
-Nous éliminons Slack pour sa non gestions des contacts qui semble être primordial dans une entreprise de B2B afin de pouvoir mieux gérer ses clients.
-MailerLite semble être une bonne solution mais ne propose pas de messagerie instantanée contrairement à Microsoft 365.
-De ce fait nous opterons pour le logiciel payant Microsoft 365 pour son grand nombre de mails et de contacts possible et pour son grand espace de stockage. De plus ses critères correspondent aux demandes du client.
+
+***
+D'après ce tableau comparatif nous avons décidé ceci : 
+Slack n'est pas une solution viable, du fait qu'il ne propose pas de gestion des contacts à proprement parler. Ce qui semble être primordial dans une entreprise de B2B afin de pouvoir mieux gérer ses clients et autres.
+Entre Microsoft 365 et MailerLite cela est plus compliqué, les deux peuvent être utilisé dans le cadre de cet entreprise mais Microsoft dispose d'une plus d'espace de stockage et d'envoie groupés de mail ce qui peut être plus utile.
+De plus MailerLite ne propose pas de service de messagerie instantanée contrairement à Microsoft 365, ce qui est un petit plus pour Microsoft 365 dans le choix du service mail.
+De ce fait nous opterons donc pour le logiciel payant Microsoft 365, malgré que ce soit un logiciel assez lourd, mais très complet dans ses applications possibles.
 
 
 # 5)Synthèse de la solution finale et de son architecture 
