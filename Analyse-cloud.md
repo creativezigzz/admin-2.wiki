@@ -37,7 +37,7 @@ Les services web et mail ainsi que le SOA externe peuvent être stockés dans un
 
 Il a été choisit de créer une architecture réseau séparée avec une trusted zone et une DMZ afin de limiter les risques de sécurité.
 
-![image](https://user-images.githubusercontent.com/75579209/224376541-672c12fa-e127-4f8f-a819-dac0ae916054.png)
+![image](https://user-images.githubusercontent.com/75579209/225653022-18326188-8f61-4e59-a615-b58fa3689b3e.png)
 
 
 
