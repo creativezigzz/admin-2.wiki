@@ -51,11 +51,14 @@ Azure est un service proposé par Microsoft, il permet l'utilisation d'ACI (Azur
 Grace à Docker, la conteneurisation est directement appliquée et le cloud computing peut être rapidement mit en place.
 Les services proposés par Azure sont variés.
 En fonction des besoins de l'entreprise, les tarifs proposés par azure peuvent varier et rapidement augmenter si les besoins sont diverses et importants. Le tarif proposé par Microsoft pour un pack "Intégration continue et déploiement continu pour les conteneurs" s'élève à près de 700$ par mois.
-Microsoft s'est engagé à fournir des serveurs tournant 100% aux énergies renouvelables ainsi que leurs bureaux d'ici 2025 en Europe, Moyen orient et Afrique.
+Microsoft s'est engagé à fournir des serveurs tournant 100% aux énergies renouvelables ainsi que leurs bureaux d'ici 2025 en Europe, Moyen orient et Afrique.  
+[Green it chez Azure](https://azure.microsoft.com/en-us/blog/sharing-the-latest-improvements-to-efficiency-in-microsoft-s-datacenters/#:~:text=We%20are%20committed%20to%20shifting,centers%2C%20buildings%2C%20and%20campuses.) (Consulté le 10 mars 2023)  
+[Comparatif sécurité Azure et AWS](https://nira.com/aws-security-vs-azure-security/#:~:text=AWS%20and%20Azure%20are%20almost,services%20and%20options%20than%20Azure) (Consulté le 10 mars 2023)
 
 * ### AWS :  
 Le service cloud d'Amazon est le plus utilisé actuellement, il fournit des services similaires à Azure. Pour ce qui est de la sécurité, AWS et Azure sont au même niveau, AWS à juste une documentation de meilleure qualité qu'Azure et fournit un système de cryptage plus évolué avec Galois Counter Mode (GCM).
-AWS s'est engagé à réduire ses émissions de gaz à effet de serre afin d'avoir des serveurs durables. Amazon est le leader mondial de la mise en vert de ses serveurs avec comme objectif 100% des serveurs tournants aux énergies renouvelables en 2025.
+AWS s'est engagé à réduire ses émissions de gaz à effet de serre afin d'avoir des serveurs durables. Amazon est le leader mondial de la mise en vert de ses serveurs avec comme objectif 100% des serveurs tournants aux énergies renouvelables en 2025.  
+[Green it chez AWS](https://www.lightreading.com/climate-change/aws-microsoft-lead-charge-in-data-center-sustainability/d/d-id/783387) (Consulté le 10 mars 2023)
 
 * ### Heroku :  
 Heroku est plus utilisé pour des petites infrastructures mais prend aussi en charge les containers. De plus Heroku n'est disponible qu'en Europe et aux États-Unis, si certains clients de l'entreprise sont en Asie, ils vont possiblement avoir des délais. 
@@ -80,9 +83,3 @@ La solution finale proposée au client est de passer par AWS pour fournir les se
 Les services seront séparés en container et hébergé sur le cloud.
 Ceux-ci seront séparés en 2 avec une trusted zone accessible qu'aux employés de l'entreprise qui ont été autorisés. Elle contiendra les services internes : web, SOA et résolveur DNS.
 L'autre partie sera la DMZ qui sera accessible à tous, elle contiendra le SOA externe, le serveur Mail et web externe.
-
-## Sources : 
-
-* [Green it chez Azure](https://azure.microsoft.com/en-us/blog/sharing-the-latest-improvements-to-efficiency-in-microsoft-s-datacenters/#:~:text=We%20are%20committed%20to%20shifting,centers%2C%20buildings%2C%20and%20campuses.)
-* [Comparatif sécurité Azure et AWS](https://nira.com/aws-security-vs-azure-security/#:~:text=AWS%20and%20Azure%20are%20almost,services%20and%20options%20than%20Azure)
-* [Green it chez AWS](https://www.lightreading.com/climate-change/aws-microsoft-lead-charge-in-data-center-sustainability/d/d-id/783387) 
